@@ -1,0 +1,6 @@
+python-dotenv
+matplotlib
+langchain
+langchain-classic
+langchain-openai
+openai
